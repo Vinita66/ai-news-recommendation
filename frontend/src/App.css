@@ -1,0 +1,442 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f7f7f8;
+  color: #171717;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.navbar {
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 7%;
+  background: white;
+  border-bottom: 1px solid #e5e5e5;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.logo span {
+  color: #6c4cff;
+}
+
+.nav-links {
+  display: flex;
+  gap: 35px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #555;
+  font-size: 15px;
+}
+
+.nav-links a:hover {
+  color: #6c4cff;
+}
+
+.login-btn,
+.explore-btn {
+  border: none;
+  background: #6c4cff;
+  color: white;
+  padding: 12px 22px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.hero {
+  min-height: 500px;
+  display: flex;
+  align-items: center;
+  padding: 70px 10%;
+  background: linear-gradient(120deg, #11111b, #29234d);
+  color: white;
+}
+
+.hero-content {
+  max-width: 700px;
+}
+
+.hero-tag,
+.small-title {
+  color: #8068ff;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+.hero h1 {
+  font-size: 58px;
+  line-height: 1.08;
+  margin-bottom: 25px;
+}
+
+.hero h1 span {
+  color: #a895ff;
+}
+
+.hero-text {
+  max-width: 600px;
+  line-height: 1.7;
+  color: #d1d1d1;
+  margin-bottom: 30px;
+}
+
+.news-section {
+  padding: 70px 8%;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin-bottom: 30px;
+}
+
+.section-header h2,
+.recommendation h2 {
+  font-size: 34px;
+}
+
+.section-header input {
+  width: 280px;
+  padding: 13px 18px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+}
+
+.categories {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 35px;
+  flex-wrap: wrap;
+}
+
+.categories button {
+  padding: 10px 20px;
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.categories button:hover,
+.categories .active-category {
+  background: #6c4cff;
+  color: white;
+  border-color: #6c4cff;
+}
+
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.news-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #e7e7e7;
+  transition: 0.3s;
+}
+
+.news-card:hover {
+  transform: translateY(-5px);
+}
+
+.news-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.news-content {
+  padding: 22px;
+}
+
+.category {
+  display: inline-block;
+  color: #6c4cff;
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.news-content h3 {
+  font-size: 20px;
+  line-height: 1.3;
+  margin-bottom: 12px;
+}
+
+.news-content p {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.read-btn {
+  border: none;
+  background: transparent;
+  color: #6c4cff;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.recommendation {
+  padding: 70px 10%;
+  background: #11111b;
+  color: white;
+  text-align: center;
+}
+
+.recommendation > p {
+  max-width: 650px;
+  margin: 20px auto;
+  color: #bbb;
+  line-height: 1.6;
+}
+
+.recommendation-box {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 45px;
+}
+
+.recommendation-box div {
+  background: #1d1d2a;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: left;
+}
+
+.recommendation-box span {
+  color: #8c78ff;
+  font-size: 13px;
+}
+
+.recommendation-box h3 {
+  margin: 15px 0 10px;
+}
+
+.recommendation-box p {
+  color: #aaa;
+  line-height: 1.5;
+}
+
+.no-results {
+  text-align: center;
+  padding: 60px;
+}
+
+footer {
+  padding: 40px 8%;
+  background: #09090d;
+  color: #aaa;
+  text-align: center;
+}
+
+footer .logo {
+  color: white;
+  margin-bottom: 15px;
+}
+
+footer p {
+  margin: 8px;
+  font-size: 14px;
+}
+
+@media (max-width: 900px) {
+  .news-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .recommendation-box {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 45px;
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    padding: 0 5%;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .hero {
+    padding: 60px 7%;
+  }
+
+  .hero h1 {
+    font-size: 38px;
+  }
+
+  .section-header {
+    display: block;
+  }
+
+  .section-header input {
+    width: 100%;
+    margin-top: 20px;
+  }
+
+  .news-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .news-section {
+    padding: 50px 5%;
+  }
+}
+.interest-section {
+  padding: 60px 8%;
+  background: white;
+}
+
+.interest-text {
+  color: #666;
+  max-width: 700px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.interest-buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.interest-buttons button {
+  padding: 11px 20px;
+  border: 1px solid #ddd;
+  background: #f8f8fa;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.interest-buttons button:hover {
+  border-color: #6c4cff;
+  color: #6c4cff;
+}
+
+.interest-buttons .interest-active {
+  background: #6c4cff;
+  color: white;
+  border-color: #6c4cff;
+}
+
+.semantic-tags {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.semantic-tags span {
+  background: #f0edff;
+  color: #6c4cff;
+  padding: 5px 9px;
+  border-radius: 15px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.recommendation-box {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.recommendation-card {
+  min-height: 300px;
+}
+
+.recommendation-card span {
+  font-size: 11px;
+}
+
+.recommendation-card h3 {
+  line-height: 1.4;
+}
+
+.semantic-info {
+  margin-top: 15px;
+  padding: 13px;
+  background: #272737;
+  border-radius: 8px;
+}
+
+.semantic-info strong {
+  font-size: 13px;
+  color: #d8d2ff;
+}
+
+.semantic-info ul {
+  padding-left: 18px;
+  margin-top: 8px;
+}
+
+.semantic-info li {
+  color: #aaa;
+  font-size: 12px;
+  line-height: 1.5;
+  margin-bottom: 4px;
+}
+
+.recommendation-read {
+  margin-top: 15px;
+}
+
+.recommendation-loading {
+  margin-top: 40px;
+  color: #aaa;
+  padding: 30px;
+}
+
+@media (max-width: 900px) {
+  .recommendation-box {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .interest-section {
+    padding: 50px 5%;
+  }
+
+  .interest-buttons {
+    gap: 8px;
+  }
+
+  .interest-buttons button {
+    padding: 9px 15px;
+  }
+}
